@@ -65,19 +65,25 @@ const projects = [
     accent: 'from-teal-700/40',
   },
   {
-    id: 'garagerick',
+    id: 'rick',
     featured: true, // aparece na home; todos aparecem em /projetos
-    name: 'Garagerick',
+    name: 'Cinerick · Garagerick · Cozinherick',
     // Vídeos no YouTube (não listados) no lugar da captura de tela: horizontal no desktop, vertical no celular.
     // thumb: miniatura do YouTube usada como capa (nem todo vídeo tem maxresdefault; Shorts costumam ter só sddefault).
     video: {
-      duration: '1:15',
-      landscape: { id: 'Tnluhnc9Cjc', thumb: 'maxresdefault' },
-      portrait: { id: 'hnNgl5TcOmw', thumb: 'sddefault' },
+      duration: '3:09',
+      landscape: { id: 'eEDNMqWhmpA', thumb: 'maxresdefault' },
+      portrait: { id: 'Dx-QwpOSPhA', thumb: 'maxresdefault' },
     },
-    stack: ['Astro', 'TypeScript', 'Tailwind CSS', 'Content Collections', 'ESLint', 'Prettier'],
-    live: 'https://garagerick.vercel.app/',
-    code: 'https://github.com/ErickLarssen/garagerick',
+    // Três sites irmãos num card só: cada um com link próprio para o site e o código.
+    // `live` aponta para o primeiro, para contadores e listas que esperam um link por projeto.
+    sites: [
+      { name: 'Cinerick', live: 'https://cinerickonline.netlify.app/', code: 'https://github.com/ErickLarssen/cinerick' },
+      { name: 'Garagerick', live: 'https://garagerick.vercel.app/', code: 'https://github.com/ErickLarssen/garagerick' },
+      { name: 'Cozinherick', live: 'https://cozinherick.vercel.app/', code: 'https://github.com/ErickLarssen/cozinherick' },
+    ],
+    live: 'https://cinerickonline.netlify.app/',
+    stack: ['Astro', 'Next.js', 'TypeScript', 'Tailwind CSS', 'GSAP', 'shadcn/ui'],
     accent: 'from-crimson/40',
   },
   {
@@ -97,15 +103,6 @@ const projects = [
     live: 'https://previtempo-six.vercel.app/',
     code: 'https://github.com/ErickLarssen/previtempo',
     accent: 'from-teal-700/40',
-  },
-  {
-    id: 'cinerick',
-    name: 'CinErick',
-    image: 'cinerick',
-    stack: ['HTML5', 'CSS3', 'JavaScript'],
-    live: 'https://cinerick.online/',
-    code: 'https://github.com/ErickLarssen/cinerick',
-    accent: 'from-crimson/40',
   },
 ]
 

@@ -41,8 +41,8 @@ export default function Footer() {
           <div>
             <h4 className="font-mono text-xs text-gold uppercase tracking-widest mb-6">{t.projects}</h4>
             <ul className="flex flex-col gap-3 text-sm text-mist-500">
-              {projects.map((p) => (
-                <li key={p.id}>
+              {projects.flatMap((p) => p.sites ?? [p]).map((p) => (
+                <li key={p.name}>
                   <a href={p.live ?? p.code} target="_blank" rel="noreferrer" className="hover:text-mist-100 transition-colors">{p.name}</a>
                 </li>
               ))}

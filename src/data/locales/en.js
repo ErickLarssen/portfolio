@@ -69,6 +69,7 @@ export default {
       solutionTeam: 'What we built',
       view: 'View project',
       code: 'Code',
+      codeOf: (name) => `${name} source code`,
       open: (name) => `Open ${name} in a new tab`,
       screenshot: (name) => `Screenshot of ${name}`,
       all: (count) => `See all ${count} projects`,
@@ -198,18 +199,18 @@ export default {
         'Keyboard shortcuts and a presenter mode with a timer',
       ],
     },
-    garagerick: {
-      kind: 'Personal site · Showcase',
-      highlight: 'My favorite cars and bikes, down to the Top 1',
+    rick: {
+      kind: 'Personal sites · Series of 3',
+      highlight: 'Movies, cars and food, ranked down to the Top 1',
       problem:
-        'A passion project and sibling of CinErick: bringing together my favorite cars and motorcycles with the visual care of an automotive showroom, not just a plain list.',
+        'Passion projects: bringing together what I love most about film, cars and cooking with the visual care of a showcase, not just a plain list.',
       solution:
-        'A static site with four rankings (everyday cars, sports cars, classics and motorcycles) counting down to the Top 1, a full-screen showcase with arrow and swipe navigation, search and a spec sheet for each vehicle.',
+        'Three sibling sites with the same idea and their own identity: Cinerick, with 12 rankings of movies, series and characters in full-screen slides; Garagerick, with cars and motorcycles counting down; and Cozinherick, with my favorite dishes in a scroll-driven carousel.',
       engineering: [
-        'Markdown content with Astro Content Collections',
-        'A build that fails if any ranking becomes inconsistent',
-        'Images optimized as AVIF and WebP',
-        'Security headers and long-term caching on Vercel',
+        'Cinerick rebuilt in Astro: static HTML, plain CSS and optimized images',
+        'Garagerick in Astro, with a build that fails if a ranking becomes inconsistent',
+        'Cozinherick in Next.js, with scroll-driven GSAP animations',
+        'Content kept in data files, separate from the layout, in all three',
       ],
     },
     briefing: {
@@ -227,14 +228,6 @@ export default {
         'Weather apps on the web tend to be cluttered and hard to use.',
       solution:
         'A clean weather dashboard with city search, geolocation, extended forecast and well-handled loading and error states.',
-    },
-    cinerick: {
-      kind: 'Personal site',
-      highlight: 'Film love, in rankings',
-      problem:
-        'A passion project: bringing together in one place the movies, series, animations and heroes that shaped my life.',
-      solution:
-        'A site with 11 themed ranking pages, an interactive carousel and a responsive layout, built with nothing but HTML, CSS and vanilla JavaScript.',
     },
   },
 

@@ -7,9 +7,8 @@ import { GithubIcon } from '../ui/Brand'
 import proadesk from '../../assets/projects/proadesk.webp'
 import briefing from '../../assets/projects/briefing.webp'
 import previtempo from '../../assets/projects/previtempo.webp'
-import cinerick from '../../assets/projects/cinerick.webp'
 
-const images = { proadesk, briefing, previtempo, cinerick }
+const images = { proadesk, briefing, previtempo }
 
 function TiltShot({ project }) {
   const { ui } = useContent()
@@ -169,26 +168,41 @@ export default function ProjectRow({ project, index }) {
           ))}
         </div>
 
-        <div className="flex flex-wrap gap-6 font-mono text-sm">
-          {project.live && (
-            <a
-              href={project.live}
-              target="_blank"
-              rel="noreferrer"
-              className={`${project.desktopOnly ? 'hidden lg:inline-flex' : 'inline-flex'} items-center gap-1.5 text-gold hover:text-gold-light`}
-            >
-              {t.view} <ArrowUpRight size={16} />
+        {project.sites ? (
+          <ul className="flex flex-col gap-3 font-mono text-sm">
+            {project.sites.map((site) => (
+              <li key={site.name} className="flex flex-wrap items-center gap-6">
+                <a href={site.live} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1.5 text-gold hover:text-gold-light">
+                  {site.name} <ArrowUpRight size={16} />
+                </a>
+                <a href={site.code} target="_blank" rel="noreferrer" aria-label={t.codeOf(site.name)} className="inline-flex items-center gap-2 text-mist-900 hover:text-mist-100">
+                  <GithubIcon size={16} /> {t.code}
+                </a>
+              </li>
+            ))}
+          </ul>
+        ) : (
+          <div className="flex flex-wrap gap-6 font-mono text-sm">
+            {project.live && (
+              <a
+                href={project.live}
+                target="_blank"
+                rel="noreferrer"
+                className={`${project.desktopOnly ? 'hidden lg:inline-flex' : 'inline-flex'} items-center gap-1.5 text-gold hover:text-gold-light`}
+              >
+                {t.view} <ArrowUpRight size={16} />
+              </a>
+            )}
+            {project.live && project.desktopOnly && (
+              <span className="lg:hidden inline-flex items-center gap-2 text-mist-900">
+                <Monitor size={16} aria-hidden="true" /> {t.desktopOnly}
+              </span>
+            )}
+            <a href={project.code} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 text-mist-900 hover:text-mist-100">
+              <GithubIcon size={16} /> {t.code}
             </a>
-          )}
-          {project.live && project.desktopOnly && (
-            <span className="lg:hidden inline-flex items-center gap-2 text-mist-900">
-              <Monitor size={16} aria-hidden="true" /> {t.desktopOnly}
-            </span>
-          )}
-          <a href={project.code} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 text-mist-900 hover:text-mist-100">
-            <GithubIcon size={16} /> {t.code}
-          </a>
-        </div>
+          </div>
+        )}
       </ScrollReveal>
     </article>
   )

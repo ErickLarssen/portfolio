@@ -72,6 +72,7 @@ export default {
       solutionTeam: 'O que construímos',
       view: 'Ver projeto',
       code: 'Código',
+      codeOf: (name) => `Código do ${name}`,
       open: (name) => `Abrir ${name} em nova aba`,
       screenshot: (name) => `Tela do projeto ${name}`,
       all: (count) => `Ver todos os ${count} projetos`,
@@ -201,18 +202,18 @@ export default {
         'Atalhos de teclado e modo apresentador com cronômetro',
       ],
     },
-    garagerick: {
-      kind: 'Site pessoal · Vitrine',
-      highlight: 'Meus carros e motos favoritos, até o Top 1',
+    rick: {
+      kind: 'Sites pessoais · Série de 3',
+      highlight: 'Filmes, carros e comida, em rankings até o Top 1',
       problem:
-        'Um projeto de paixão, irmão do CinErick: reunir meus carros e motos favoritos com o cuidado visual de uma vitrine automotiva, e não numa lista comum.',
+        'Projetos de paixão: reunir o que mais gosto em cinema, carros e cozinha com o cuidado visual de uma vitrine, e não numa lista comum.',
       solution:
-        'Site estático com quatro rankings (populares, esportivos, antigos e motos) em contagem regressiva até o Top 1, vitrine em tela cheia com setas e gestos, busca e ficha técnica de cada veículo.',
+        'Três sites irmãos com a mesma ideia e identidade própria: o Cinerick, com 12 rankings de filmes, séries e personagens em slides de tela cheia; o Garagerick, com carros e motos em contagem regressiva; e o Cozinherick, com meus pratos favoritos num carrossel guiado pela rolagem.',
       engineering: [
-        'Conteúdo em Markdown com Content Collections do Astro',
-        'Build que falha se algum ranking ficar inconsistente',
-        'Imagens otimizadas em AVIF e WebP',
-        'Cabeçalhos de segurança e cache longo na Vercel',
+        'Cinerick refeito em Astro: HTML estático, CSS puro e imagens otimizadas',
+        'Garagerick em Astro, com build que falha se um ranking ficar inconsistente',
+        'Cozinherick em Next.js, com animações do GSAP guiadas pela rolagem',
+        'Conteúdo em arquivos de dados, separado do layout, nos três',
       ],
     },
     briefing: {
@@ -230,14 +231,6 @@ export default {
         'Os apps de previsão do tempo na web costumam ser poluídos e difíceis de usar.',
       solution:
         'Dashboard de clima limpo, com busca por cidade, geolocalização, previsão estendida e estados de carregamento e erro bem tratados.',
-    },
-    cinerick: {
-      kind: 'Site pessoal',
-      highlight: 'Cinefilia em rankings',
-      problem:
-        'Um projeto de paixão: reunir num só lugar os filmes, séries, animações e heróis que marcaram minha vida.',
-      solution:
-        'Site com 11 páginas temáticas em formato de ranking, carrossel interativo e layout responsivo, feito só com HTML, CSS e JavaScript puro.',
     },
   },
 
