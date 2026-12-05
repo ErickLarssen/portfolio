@@ -7,7 +7,7 @@ import LanguageToggle from '../ui/LanguageToggle'
 import { EagleMark, GithubIcon, LinkedinIcon, WhatsappIcon } from '../ui/Brand'
 import { useContent } from '../../i18n/context'
 
-const sections = ['sobre', 'projetos', 'servicos', 'processo', 'recrutadores', 'contato']
+const sections = ['sobre', 'projetos', 'servicos', 'processo', 'recrutadores', 'idiomas', 'contato']
 const MotionLink = motion.create(Link)
 
 export default function Navbar() {
@@ -46,7 +46,7 @@ export default function Navbar() {
             <span className="font-body text-sm font-bold tracking-[0.25em] uppercase text-mist-100 whitespace-nowrap">Erick Silva</span>
           </Link>
 
-          <nav className="hidden lg:flex items-center gap-5 xl:gap-8" aria-label={ui.nav.main}>
+          <nav className="hidden xl:flex items-center gap-6 2xl:gap-8" aria-label={ui.nav.main}>
             {navLinks.map((link) => (
               <Link
                 key={link.id}
@@ -60,7 +60,7 @@ export default function Navbar() {
             ))}
           </nav>
 
-          <div className="hidden lg:flex items-center gap-3 xl:gap-4">
+          <div className="hidden xl:flex items-center gap-4">
             <LanguageToggle />
             <MagneticButton
               as="a"
@@ -74,7 +74,7 @@ export default function Navbar() {
             </MagneticButton>
           </div>
 
-          <div className="lg:hidden z-50 flex items-center gap-3">
+          <div className="xl:hidden z-50 flex items-center gap-3">
             <LanguageToggle />
             <button
               className="text-mist-100 p-2"

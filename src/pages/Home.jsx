@@ -7,6 +7,7 @@ import StatsSection from '../components/sections/StatsSection'
 import ServicesGrid from '../components/sections/ServicesGrid'
 import ProcessTimeline from '../components/sections/ProcessTimeline'
 import TechStack from '../components/sections/TechStack'
+import LanguagesSection from '../components/sections/LanguagesSection'
 import FAQSection from '../components/sections/FAQSection'
 import CTASection from '../components/sections/CTASection'
 import Testimonials from '../components/sections/Testimonials'
@@ -26,6 +27,7 @@ export default function Home() {
       <ServicesGrid />
       <ProcessTimeline />
       <TechStack />
+      <LanguagesSection />
       <FAQSection />
       <CTASection />
     </main>

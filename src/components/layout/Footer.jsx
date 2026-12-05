@@ -2,7 +2,7 @@ import { Link, useLocation } from 'react-router-dom'
 import { EagleMark, GithubIcon, LinkedinIcon, WhatsappIcon } from '../ui/Brand'
 import { useContent } from '../../i18n/context'
 
-const links = ['sobre', 'servicos', 'processo', 'recrutadores', 'duvidas']
+const links = ['sobre', 'servicos', 'processo', 'recrutadores', 'idiomas', 'duvidas']
 
 export default function Footer() {
   const year = new Date().getFullYear()

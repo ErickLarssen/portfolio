@@ -128,6 +128,12 @@ const stack = [
   { id: 'deploy', items: ['Illustrator', 'Design systems', 'Vercel', 'Render'] },
 ]
 
+// Vídeo sobre idiomas (YouTube, não listado). Só existe na versão vertical.
+const languagesVideo = {
+  duration: '1:40',
+  portrait: { id: 'BTuFTkMGIrA', thumb: 'maxresdefault' },
+}
+
 const marquee = ['React', 'Node.js', 'Express', 'Prisma', 'MySQL', 'Tailwind CSS', 'GSAP', 'TanStack Query', 'Zod', 'Jest', 'Vitest', 'Vite', 'Vercel', 'Illustrator']
 
 // Junta os dados fixos com os textos de um idioma.
@@ -149,6 +155,7 @@ function build(t) {
     story: t.story,
     testimonials: t.testimonials,
     marquee,
+    languagesVideo,
   }
 }
 
